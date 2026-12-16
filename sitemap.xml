@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://delsecurity.com.ar/</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://delsecurity.com.ar/"/>
@@ -89,5 +89,11 @@
     <xhtml:link rel="alternate" hreflang="es-AR" href="https://delsecurity.com.ar/privacidad/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://delsecurity.com.ar/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://delsecurity.com.ar/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://delsecurity.com.ar/casos/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
