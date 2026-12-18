@@ -297,6 +297,55 @@ footer a:hover{color:var(--cyan)}
 .case-cta p{margin-bottom:20px}
 @media(max-width:980px){.cases{grid-template-columns:repeat(2,1fr)}.case,.case.big{grid-column:span 1}}
 @media(max-width:620px){.cases{grid-template-columns:1fr}}
+/* ---------- v3: portada más liviana (dic 2026) ---------- */
+/* nada por debajo de 14 px y sin mayúsculas forzadas */
+.eyebrow{font-size:.9375rem;letter-spacing:.06em;text-transform:none}
+.nav ul a{font-size:.9375rem;letter-spacing:.03em;text-transform:none}
+.btn{letter-spacing:.03em;text-transform:none;font-size:.9375rem}
+.nav .btn{font-size:.875rem}
+.stats li>span{font-size:.875rem;letter-spacing:.03em;text-transform:none}
+.card h3,.case h3{text-transform:none;letter-spacing:.01em}
+.card p,.case p{font-size:1rem}
+.card .more-link,.case-link{font-size:.875rem;letter-spacing:.03em;text-transform:none}
+.case-tag{font-size:.875rem;letter-spacing:.06em;text-transform:none}
+.case .note{font-size:.875rem}
+.trio figcaption{font-size:.875rem;letter-spacing:.06em;text-transform:none}
+.cinfo dt{font-size:.875rem;letter-spacing:.03em;text-transform:none}
+.field label{font-size:.875rem;letter-spacing:.03em;text-transform:none}
+.fnote,.fpriv{font-size:.875rem}
+footer p{font-size:.875rem}
+.lang{font-size:.875rem}
+.card .no{font-size:.875rem}
+/* trayectoria: línea de años y la historia completa desplegable */
+.tl em{font-size:1rem;letter-spacing:.02em;text-transform:none;min-height:0;margin-bottom:0}
+.tl-more{margin-top:clamp(30px,4vw,48px);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.tl-more summary{cursor:pointer;padding:18px 0;font-family:var(--cnd);font-weight:700;font-size:1rem;color:var(--cyan);list-style:none}
+.tl-more summary::-webkit-details-marker{display:none}
+.tl-more summary::after{content:" +";}
+.tl-more[open] summary::after{content:" \2212";}
+.tl-more ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(24px,4vw,56px);padding:4px 0 26px}
+.tl-more b{display:block;font-family:var(--cnd);font-weight:700;color:var(--tx);margin-bottom:4px}
+.tl-more p{color:var(--tx2);font-size:1rem;line-height:1.65}
+@media(max-width:760px){.tl-more ul{grid-template-columns:1fr}}
+/* casos: 4 en la portada, en dos columnas */
+.cases .case-cta{grid-column:span 3}
+@media(max-width:980px){.cases .case-cta{grid-column:span 1}}
+@media(max-width:620px){.cases .case-cta{grid-column:auto}}
+/* cómo trabajamos y preguntas frecuentes */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.6vw,22px)}
+.steps li{border-top:1px solid rgba(0,210,255,.45);padding-top:18px}
+.steps b{display:block;font-family:var(--dsp);font-weight:800;color:var(--cyan);font-size:1rem;margin-bottom:8px}
+.steps em{display:block;font-style:normal;font-family:var(--cnd);font-weight:700;font-size:1.2rem;color:var(--tx);margin-bottom:6px;line-height:1.2}
+.steps p{color:var(--tx2);font-size:1rem;line-height:1.65}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+.faq{max-width:860px;border-top:1px solid var(--hair)}
+.qa{border-bottom:1px solid var(--hair)}
+.qa summary{cursor:pointer;list-style:none;padding:20px 32px 20px 0;position:relative;font-family:var(--cnd);font-weight:700;font-size:1.2rem;color:var(--tx)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;right:4px;top:18px;color:var(--cyan);font-size:1.3rem}
+.qa[open] summary::after{content:"\2212"}
+.qa p{color:var(--tx2);padding:0 0 22px;max-width:70ch}
 </style>
 </head>
 <body>
@@ -305,16 +354,18 @@ footer a:hover{color:var(--cyan)}
   <div class="wrap">
     <a href="#top" aria-label="Del Security"><img src="/assets/Logo%20Del-opt.png?v=2" alt="Del Security" width="655" height="120" decoding="async"></a>
     <ul id="menu">
-      <li><a href="#nosotros">About</a></li>
-      <li><a href="#servicios">Services</a></li>
-      <li><a href="#casos">Case studies</a></li>
-      <li><a href="#porque">Why us</a></li>
-      <li><a href="#trayectoria">Track record</a></li>
-      <li class="m-only"><a href="#contacto">Contact</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#cases">Case studies</a></li>
+      <li><a href="#why-us">Why us</a></li>
+      <li><a href="#how-we-work">How we work</a></li>
+      <li><a href="#track-record">Track record</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li class="m-only"><a href="#contact">Contact</a></li>
     </ul>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     <div class="lang"><a href="/" hreflang="es">ES</a><a href="/en/" aria-current="true">EN</a></div>
-    <a class="btn" href="#contacto">Contact</a>
+    <a class="btn" href="#contact">Contact</a>
   </div>
 </nav>
 
@@ -326,8 +377,8 @@ footer a:hover{color:var(--cyan)}
     <h1>Power your business <span>with secure AI</span></h1>
     <p class="lede">We implement AI with the confidence of a team that has protected critical infrastructure for 25 years: automation, private models, and measurable results.</p>
     <div class="cta-row">
-      <a class="btn" href="#contacto">Start with AI today</a>
-      <a class="btn btn-g" href="#servicios">See services</a>
+      <a class="btn" href="#contact">Start with AI today</a>
+      <a class="btn btn-g" href="#services">See services</a>
     </div>
   </div>
 </header>
@@ -336,7 +387,7 @@ footer a:hover{color:var(--cyan)}
   <div class="wrap" style="padding:0"><ul><li style="padding-left:var(--pad)"><b>+<span class="ct" data-to="25">25</span></b><span>Years sustaining<br>critical infrastructure</span></li><li><b>+<span class="ct" data-to="150">150</span></b><span>Companies<br>served</span></li><li><b>99.99<span style='font-size:.62em'>%</span></b><span>Uptime on<br>managed infrastructure</span></li><li style="padding-right:var(--pad)"><b>24/7</b><span>Monitoring and on-call<br>for clients</span></li></ul></div>
 </section>
 
-<section class="sec" id="nosotros">
+<section class="sec" id="about">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">About us</span>
@@ -348,29 +399,29 @@ footer a:hover{color:var(--cyan)}
   </div>
 </section>
 
-<section class="sec" id="servicios" style="padding-top:0">
+<section class="sec" id="services" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">Services</span>
       <h2 class="h2">Applied AI, on secure foundations.</h2>
       <p class="lede">We implement AI and automation across the entire stack: from hardware and network to private models. Every solution is documented, auditable, and under your exclusive control.</p>
     </div>
-    <div class="svcs"><article class="card chrome rv"><img src="/assets/cards/ai.jpg" alt="Applied Artificial Intelligence" loading="lazy" width="541" height="617" decoding="async"><div class="in"><h3>Applied Artificial Intelligence</h3><p>Automation, AI agents, on-premise private models and business intelligence to scale the business with measurable results.</p><ul class="tags"><li>Agents</li><li>Automation</li><li>Private models</li><li>Business intelligence</li></ul><a class="more-link" href="/en/ai-for-business/">AI for business: see service &rarr;</a><br><a class="more-link" href="/en/ai-assistant-for-tradespeople/">Self-employed? AI assistant &rarr;</a></div></article><article class="card chrome rv"><img src="/assets/cards/ciber.jpg" alt="Cybersecurity" loading="lazy" width="537" height="563" decoding="async"><div class="in"><h3>Cybersecurity</h3><p>Comprehensive protection of enterprise systems, networks and data. Pentesting, firewalls and IPS/IDS.</p><ul class="tags"><li>Pentesting</li><li>Firewalls</li><li>IPS/IDS</li><li>Incident response</li></ul></div></article><article class="card chrome rv"><img src="/assets/cards/infra.jpg" alt="Physical Infrastructure" loading="lazy" width="551" height="622" decoding="async"><div class="in"><h3>Physical Infrastructure</h3><p>Design, implementation and support of data centers and server rooms.</p><ul class="tags"><li>Data centers</li><li>Server rooms</li><li>Networking</li><li>Support</li></ul></div></article><article class="card chrome rv"><img src="/assets/cards/cloud.jpg" alt="Cloud Infrastructure & Virtualization" loading="lazy" width="534" height="608" decoding="async"><div class="in"><h3>Cloud Infrastructure & Virtualization</h3><p>Migration, management and optimization of cloud and virtual environments.</p><ul class="tags"><li>Migration</li><li>Virtualization</li><li>Hybrid</li><li>Optimization</li></ul></div></article><article class="card chrome rv"><img src="/assets/cards/audit.jpg" alt="Audit, Risk & Compliance" loading="lazy" width="537" height="558" decoding="async"><div class="in"><h3>Audit, Risk & Compliance</h3><p>Comprehensive evaluation of IT controls under international frameworks — now extended to the AI models your company is starting to adopt. We identify gaps, manage risk, and guide compliance end to end.</p><ul class="tags"><li>AI governance</li><li>ISO 27001</li><li>PCI DSS</li><li>Risk management</li></ul></div></article><article class="card card-cta chrome rv"><div class="in"><h3>Not sure where to start?</h3><p>A diagnostic meeting, free and with no strings attached, to understand the real situation before proposing anything.</p><div class="cta-row" style="margin-top:22px"><a class="btn" href="#contacto">Book a call</a></div></div></article></div>
+    <div class="svcs"><article class="card chrome rv"><img src="/assets/cards/ai.jpg" alt="Applied Artificial Intelligence" loading="lazy" width="541" height="617" decoding="async"><div class="in"><h3>Applied Artificial Intelligence</h3><p>Automation, AI agents, on-premise private models and business intelligence to scale the business with measurable results.</p><a class="more-link" href="/en/ai-for-business/">AI for business: see service &rarr;</a><br><a class="more-link" href="/en/ai-assistant-for-tradespeople/">Self-employed? AI assistant &rarr;</a></div></article><article class="card chrome rv"><img src="/assets/cards/ciber.jpg" alt="Cybersecurity" loading="lazy" width="537" height="563" decoding="async"><div class="in"><h3>Cybersecurity</h3><p>Comprehensive protection of enterprise systems, networks and data. Pentesting, firewalls and IPS/IDS.</p></div></article><article class="card chrome rv"><img src="/assets/cards/infra.jpg" alt="Physical Infrastructure" loading="lazy" width="551" height="622" decoding="async"><div class="in"><h3>Physical Infrastructure</h3><p>Design, implementation and support of data centers and server rooms.</p></div></article><article class="card chrome rv"><img src="/assets/cards/cloud.jpg" alt="Cloud Infrastructure & Virtualization" loading="lazy" width="534" height="608" decoding="async"><div class="in"><h3>Cloud Infrastructure & Virtualization</h3><p>Migration, management and optimization of cloud and virtual environments.</p></div></article><article class="card chrome rv"><img src="/assets/cards/audit.jpg" alt="Audit, Risk & Compliance" loading="lazy" width="537" height="558" decoding="async"><div class="in"><h3>Audit, Risk & Compliance</h3><p>Comprehensive evaluation of IT controls under frameworks such as ISO 27001 and Argentina’s Personal Data Protection Law 25,326 — now extended to the AI models your company is starting to adopt. We identify gaps, manage risk, and guide compliance end to end.</p></div></article><article class="card card-cta chrome rv"><div class="in"><h3>Not sure where to start?</h3><p>A diagnostic meeting, free and with no strings attached, to understand the real situation before proposing anything.</p><div class="cta-row" style="margin-top:22px"><a class="btn" href="#contact">Book a call</a></div></div></article></div>
   </div>
 </section>
 
-<section class="sec" id="casos" style="padding-top:0">
+<section class="sec" id="cases" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">Case studies</span>
       <h2 class="h2">What we have already solved</h2>
       <p class="lede">For confidentiality we don’t publish client names. Here are some of our projects, described by industry.</p>
     </div>
-    <div class="cases"><article class="case big chrome rv"><span class="case-tag">Industry · Germany</span><h3>Controls over private AI at a major industrial group</h3><p>We implemented controls so that every step of a private AI is audited, and so that critical calculations and processes require a person’s authorization instead of being left to automated decisions.</p><p class="note">On-site project under a confidentiality agreement.</p><ul class="tags"><li>Private AI</li><li>AI governance</li><li>Audit</li></ul></article><article class="case big chrome rv"><span class="case-tag">Incident response</span><h3>An attack nobody could stop, contained in 6 hours</h3><p>Another provider had spent a week unable to stop repeated, highly complex attacks diverting the site’s traffic to a modified copy. We contained it within 6 hours and fully recovered the site after nearly 12 hours of continuous work.</p><ul class="tags"><li>Cybersecurity</li><li>Incident response</li></ul></article><article class="case chrome rv"><span class="case-tag">Construction</span><h3>Job-site traceability: from warehouse to site and back</h3><p>We implemented and tailored an ERP for a construction company. It now knows what leaves the central warehouse, what reaches each job site and what comes back when the job ends: materials, tools and the condition of every vehicle. On the infrastructure side, critical systems that can’t tolerate downtime —like accounting— run in the cloud, while less critical repositories stay on physical servers at headquarters.</p><ul class="tags"><li>ERP</li><li>Traceability</li><li>Hybrid cloud</li></ul></article><article class="case chrome rv"><span class="case-tag">Accounting and law firms</span><h3>300+ hours a month freed up</h3><p>At an accounting firm we automated the processing of the invoices clients send in. Two people no longer do that work —over 300 hours a month— and now handle more profitable tasks that AI can’t replace. We achieved similar automation at law firms.</p><ul class="tags"><li>Automation</li><li>Applied AI</li></ul></article><article class="case chrome rv"><span class="case-tag">Independent professionals</span><h3>Assistants that take over the daily grind</h3><p>Several implementations for professionals who needed to delegate: quoting, answering inquiries and emails, and analyzing their finances to flag deviations in time.</p><ul class="tags"><li>AI assistant</li><li>Automation</li></ul></article><article class="case chrome rv"><span class="case-tag">Entrepreneurs and small businesses</span><h3>From under 10 visits a month to over 500</h3><p>Several entrepreneurs had websites only their existing customers visited: to Google and AI assistants they were invisible. After we fixed them, visits went from under 10 a month to over 500, and within a week they started showing up in AI engines. In other cases we built the site from scratch, because they had none or it ran on outdated technology that no longer met current requirements.</p><a class="case-link" href="/en/website-seo-ai-visibility/">See the website service &rarr;</a><ul class="tags"><li>SEO</li><li>AEO</li><li>Web design</li></ul></article><article class="case chrome rv"><span class="case-tag">Education</span><h3>Full platform for a private school</h3><p>We maintain its cloud infrastructure: email platform, mail servers and virtual campus.</p><ul class="tags"><li>Cloud</li><li>Email</li><li>Virtual campus</li></ul></article><article class="case chrome rv"><span class="case-tag">Call centers</span><h3>Infrastructure that can’t stop</h3><p>We support several call centers, maintaining their infrastructure in the cloud and on-premise.</p><ul class="tags"><li>Infrastructure</li><li>Cloud</li><li>Support</li></ul></article><article class="case case-cta chrome rv"><span class="case-tag">Sounds like your case?</span><h3>Tell us what you need to solve</h3><p>A free, no-obligation assessment meeting.</p><a class="btn" href="#contacto">Let’s talk</a></article></div>
+    <div class="cases"><article class="case big chrome rv"><span class="case-tag">Industry · Germany</span><h3>Controls over private AI at a major industrial group</h3><p>We implemented controls so that every step of a private AI is audited, and so that critical calculations and processes require a person’s authorization instead of being left to automated decisions.</p></article><article class="case big chrome rv"><span class="case-tag">Incident response</span><h3>An attack nobody could stop, contained in 6 hours</h3><p>We contained it within 6 hours and fully recovered the site after nearly 12 hours of continuous work.</p></article><article class="case big chrome rv"><span class="case-tag">Accounting and law firms</span><h3>300+ hours a month freed up</h3><p>At an accounting firm we automated the processing of the invoices clients send in.</p></article><article class="case big chrome rv"><span class="case-tag">Entrepreneurs and small businesses</span><h3>From under 10 visits a month to over 500</h3><p>Several entrepreneurs had websites only their existing customers visited: to Google and AI assistants they were invisible.</p></article><article class="case case-cta chrome rv"><span class="case-tag">All 8 case studies</span><h3>See all the projects in full</h3><p>Industry, incidents, construction, accounting and law firms, professionals, small businesses, education and call centers.</p><a class="btn btn-g" href="/en/cases/">See all 8 case studies</a></article><article class="case case-cta chrome rv"><span class="case-tag">Sounds like your case?</span><h3>Tell us what you need to solve</h3><p>A free, no-obligation assessment meeting.</p><a class="btn" href="#contact">Let’s talk</a></article></div>
   </div>
 </section>
 
-<section class="sec" id="porque" style="padding-top:0">
+<section class="sec" id="why-us" style="padding-top:0">
   <div class="wrap">
     <div class="split">
       <div>
@@ -386,7 +437,18 @@ footer a:hover{color:var(--cyan)}
   </div>
 </section>
 
-<section class="band" id="trayectoria">
+<section class="sec" id="how-we-work" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">How we work</span>
+      <h2 class="h2">From idea to production, with a measurable result</h2>
+      <p class="lede">Assessment first, investment second. A process designed so you never invest blindly.</p>
+    </div>
+    <ol class="steps"><li class="rv"><b>01</b><em>Free assessment</em><p>We learn your operation, your systems and where the real problem is, before proposing anything.</p></li><li class="rv"><b>02</b><em>Written proposal</em><p>We tell you what to do, in what order, on what timeline and what it costs. No fixed packages.</p></li><li class="rv"><b>03</b><em>Focused pilot</em><p>One concrete use case, a success metric agreed in writing and a defined timeline.</p></li><li class="rv"><b>04</b><em>Production and follow-up</em><p>What works goes into production with 24/7 monitoring and a named person in charge, with response times set by contract.</p></li></ol>
+  </div>
+</section>
+
+<section class="band" id="track-record">
   <img src="/assets/about-datacenter-opt.jpg" alt="" loading="lazy" width="1600" height="873" decoding="async">
   <div class="wrap">
     <div class="sec-head rv">
@@ -394,11 +456,21 @@ footer a:hover{color:var(--cyan)}
       <h2 class="h2">We grew with every wave of technology, not just the latest one</h2>
       <p class="lede">We were born almost alongside the internet in Argentina and changed with every shift: broadband, virtualization, cloud, data. Today we lean heavily on AI — and we can put it into production because we have been operating the infrastructure it runs on all along.</p>
     </div>
-    <ul class="tl"><li class="rv"><b>1999</b><em>Born with the internet</em><p>Argentina was connecting over dial-up. Networks, servers and the first corporate websites.</p></li><li class="rv"><b>2004</b><em>Broadband</em><p>ADSL brings always-on connectivity: in-house mail, remote access, and the first firewall that is genuinely needed.</p></li><li class="rv"><b>2009</b><em>Virtualization</em><p>One physical server becomes ten virtual ones. We redesigned entire infrastructures back when it was still a bet, not the norm.</p></li><li class="rv"><b>2014</b><em>Cloud and mobility</em><p>Data leaves the building and the phone becomes a workstation. We ran migrations and off-site backup years before the cloud was the obvious choice for a data center.</p></li><li class="rv"><b>2019</b><em>Data and automation</em><p>Before anyone talked about AI we were already integrating systems and putting data in order. That groundwork is what makes the rest possible today.</p></li><li class="rv"><b>Today</b><em>Applied AI</em><p>Agents and private models running on infrastructure we operate ourselves. AI is the new tool; the IT that holds it up we have been doing for 25 years.</p></li></ul>
+    <ul class="tl"><li class="rv"><b>1999</b><em>Born with the internet</em></li><li class="rv"><b>2004</b><em>Broadband</em></li><li class="rv"><b>2009</b><em>Virtualization</em></li><li class="rv"><b>2014</b><em>Cloud and mobility</em></li><li class="rv"><b>2019</b><em>Data and automation</em></li><li class="rv"><b>Today</b><em>Applied AI</em></li></ul><details class="tl-more rv"><summary>See the full story</summary><ul><li><b>1999 · Born with the internet</b><p>Argentina was connecting over dial-up. Networks, servers and the first corporate websites.</p></li><li><b>2004 · Broadband</b><p>ADSL brings always-on connectivity: in-house mail, remote access, and the first firewall that is genuinely needed.</p></li><li><b>2009 · Virtualization</b><p>One physical server becomes ten virtual ones. We redesigned entire infrastructures back when it was still a bet, not the norm.</p></li><li><b>2014 · Cloud and mobility</b><p>Data leaves the building and the phone becomes a workstation. We ran migrations and off-site backup years before the cloud was the obvious choice for a data center.</p></li><li><b>2019 · Data and automation</b><p>Before anyone talked about AI we were already integrating systems and putting data in order. That groundwork is what makes the rest possible today.</p></li><li><b>Today · Applied AI</b><p>Agents and private models running on infrastructure we operate ourselves. AI is the new tool; the IT that holds it up we have been doing for 25 years.</p></li></ul></details>
   </div>
 </section>
 
-<section class="sec contact" id="contacto">
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="h2">What people ask us before getting started</h2>
+    </div>
+    <div class="faq rv"><details class="qa"><summary>Where is the best place to start?</summary><p>With a concrete, measurable problem, not with the tool. The usual approach is to pick a process that eats up team hours today or a risk that worries you, and solve it with a focused pilot. To identify that first case we offer a free, no-obligation assessment meeting.</p></details><details class="qa"><summary>How much does it cost and how long does it take?</summary><p>It depends on the case, the state of your data and infrastructure, and where the solution has to run. That is why we don’t sell fixed packages: after the assessment we give you the scope, timeline and cost in writing, together with the metric that will define whether it worked.</p></details><details class="qa"><summary>Is my data used to train AI models?</summary><p>No. Your data is not shared with third parties or used to train models. You choose where it is processed: on-premise, private cloud or hybrid. If a hybrid setup uses an external service, what information may leave and under what conditions is agreed in writing.</p></details><details class="qa"><summary>Do you work with small businesses and independent professionals?</summary><p>Yes. Besides companies, we work with small businesses and independent professionals. For independents we use public AI, which costs less: a quote or a customer question isn’t sensitive data and doesn’t justify private infrastructure.</p></details><details class="qa"><summary>Which standards do you take into account?</summary><p>We design with Argentina’s Personal Data Protection Law 25,326 and frameworks such as ISO 27001 in mind. Our Audit, Risk & Compliance service assesses IT controls under those frameworks and now extends to the AI models your company adopts.</p></details><details class="qa"><summary>Do you work outside Buenos Aires or Argentina?</summary><p>Yes. We are based in Buenos Aires and work with companies in any country. Most of the implementation is done remotely and, when the project requires it, we travel for on-site work, as in recent projects in Germany. We work in English and Spanish.</p></details><details class="qa"><summary>What should I do if I’m under attack right now?</summary><p>The fastest way is <a href="https://wa.me/5491140275043" rel="noopener">WhatsApp, at +54 9 11 4027 5043</a>, rather than a phone call. We also handle emergencies for companies that are not yet clients. When it’s the first time we work together, we agree on an advance payment before starting.</p></details></div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
   <img src="/assets/about-security-opt.jpg" alt="" loading="lazy" width="1600" height="873" decoding="async">
   <div class="wrap">
     <div class="cgrid">
@@ -496,7 +568,7 @@ footer a:hover{color:var(--cyan)}
 })();
 </script>
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5bab0a5479c34a3798775f9788ffef61"}'></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness"],"@id":"https://delsecurity.com.ar/#organization","name":"Del Security","sameAs":["https://share.google/57Vno3HKOp63QpgCg"],"description":"Del Security — We implement AI with the confidence of a team that has protected critical infrastructure for 25 years: automation, private models, and measurable results. Buenos Aires, Argentina.","url":"https://delsecurity.com.ar/","email":"info@delsecurity.com.ar","telephone":"+54-9-11-4027-5043","foundingDate":"1999","logo":"https://delsecurity.com.ar/assets/Logo%20Del-opt.png","image":"https://delsecurity.com.ar/assets/about-datacenter-opt.jpg","address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"},"areaServed":[{"@type":"Country","name":"Argentina"},{"@type":"Place","name":"América Latina"},{"@type":"Place","name":"Europa"},{"@type":"Place","name":"Worldwide"}],"knowsAbout":["Inteligencia artificial aplicada","Agentes de IA","Modelos privados on-premise","Business intelligence","Ciberseguridad","Pentesting","Data centers","Cloud y virtualizacion","Gobierno de IA","ISO 27001","Ley 25.326"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios de Del Security","itemListElement":[{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Applied Artificial Intelligence", "description": "Automation, AI agents, on-premise private models and business intelligence to scale the business with measurable results."}},{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cybersecurity", "description": "Comprehensive protection of enterprise systems, networks and data. Pentesting, firewalls and IPS/IDS."}},{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Physical Infrastructure", "description": "Design, implementation and support of data centers and server rooms."}},{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cloud Infrastructure & Virtualization", "description": "Migration, management and optimization of cloud and virtual environments."}},{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Audit, Risk & Compliance", "description": "Comprehensive evaluation of IT controls under international frameworks — now extended to the AI models your company is starting to adopt. We identify gaps, manage risk, and guide compliance end to end."}}]}},{"@type":"WebSite","@id":"https://delsecurity.com.ar/#website","url":"https://delsecurity.com.ar/","name":"Del Security","inLanguage":"en","publisher":{"@id":"https://delsecurity.com.ar/#organization"}},{"@type":"WebPage","@id":"https://delsecurity.com.ar/en/#webpage","url":"https://delsecurity.com.ar/en/","name":"Del Security | Applied AI, Automation and Cybersecurity for Business","isPartOf":{"@id":"https://delsecurity.com.ar/#website"},"about":{"@id":"https://delsecurity.com.ar/#organization"},"inLanguage":"en"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","LocalBusiness"],"@id":"https://delsecurity.com.ar/#organization","name":"Del Security","sameAs":["https://share.google/57Vno3HKOp63QpgCg"],"description":"Del Security — We implement AI with the confidence of a team that has protected critical infrastructure for 25 years: automation, private models, and measurable results. Buenos Aires, Argentina.","url":"https://delsecurity.com.ar/","email":"info@delsecurity.com.ar","telephone":"+54-9-11-4027-5043","foundingDate":"1999","logo":"https://delsecurity.com.ar/assets/Logo%20Del-opt.png","image":"https://delsecurity.com.ar/assets/about-datacenter-opt.jpg","address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"},"areaServed":[{"@type":"Country","name":"Argentina"},{"@type":"Place","name":"América Latina"},{"@type":"Place","name":"Europa"},{"@type":"Place","name":"Worldwide"}],"knowsAbout":["Inteligencia artificial aplicada","Agentes de IA","Modelos privados on-premise","Business intelligence","Ciberseguridad","Pentesting","Data centers","Cloud y virtualizacion","Gobierno de IA","ISO 27001","Ley 25.326"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios de Del Security","itemListElement":[{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Applied Artificial Intelligence", "description": "Automation, AI agents, on-premise private models and business intelligence to scale the business with measurable results."}},{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cybersecurity", "description": "Comprehensive protection of enterprise systems, networks and data. Pentesting, firewalls and IPS/IDS."}},{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Physical Infrastructure", "description": "Design, implementation and support of data centers and server rooms."}},{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cloud Infrastructure & Virtualization", "description": "Migration, management and optimization of cloud and virtual environments."}},{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Audit, Risk & Compliance", "description": "Comprehensive evaluation of IT controls under frameworks such as ISO 27001 and Argentina’s Personal Data Protection Law 25,326 — now extended to the AI models your company is starting to adopt. We identify gaps, manage risk, and guide compliance end to end."}}]}},{"@type": "FAQPage", "@id": "https://delsecurity.com.ar/en/#faq", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Where is the best place to start?", "acceptedAnswer": {"@type": "Answer", "text": "With a concrete, measurable problem, not with the tool. The usual approach is to pick a process that eats up team hours today or a risk that worries you, and solve it with a focused pilot. To identify that first case we offer a free, no-obligation assessment meeting."}}, {"@type": "Question", "name": "How much does it cost and how long does it take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the case, the state of your data and infrastructure, and where the solution has to run. That is why we don’t sell fixed packages: after the assessment we give you the scope, timeline and cost in writing, together with the metric that will define whether it worked."}}, {"@type": "Question", "name": "Is my data used to train AI models?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your data is not shared with third parties or used to train models. You choose where it is processed: on-premise, private cloud or hybrid. If a hybrid setup uses an external service, what information may leave and under what conditions is agreed in writing."}}, {"@type": "Question", "name": "Do you work with small businesses and independent professionals?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Besides companies, we work with small businesses and independent professionals. For independents we use public AI, which costs less: a quote or a customer question isn’t sensitive data and doesn’t justify private infrastructure."}}, {"@type": "Question", "name": "Which standards do you take into account?", "acceptedAnswer": {"@type": "Answer", "text": "We design with Argentina’s Personal Data Protection Law 25,326 and frameworks such as ISO 27001 in mind. Our Audit, Risk & Compliance service assesses IT controls under those frameworks and now extends to the AI models your company adopts."}}, {"@type": "Question", "name": "Do you work outside Buenos Aires or Argentina?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We are based in Buenos Aires and work with companies in any country. Most of the implementation is done remotely and, when the project requires it, we travel for on-site work, as in recent projects in Germany. We work in English and Spanish."}}, {"@type": "Question", "name": "What should I do if I’m under attack right now?", "acceptedAnswer": {"@type": "Answer", "text": "The fastest way is WhatsApp, at +54 9 11 4027 5043, rather than a phone call. We also handle emergencies for companies that are not yet clients. When it’s the first time we work together, we agree on an advance payment before starting."}}]},{"@type":"WebSite","@id":"https://delsecurity.com.ar/#website","url":"https://delsecurity.com.ar/","name":"Del Security","inLanguage":"en","publisher":{"@id":"https://delsecurity.com.ar/#organization"}},{"@type":"WebPage","@id":"https://delsecurity.com.ar/en/#webpage","url":"https://delsecurity.com.ar/en/","name":"Del Security | Applied AI, Automation and Cybersecurity for Business","isPartOf":{"@id":"https://delsecurity.com.ar/#website"},"about":{"@id":"https://delsecurity.com.ar/#organization"},"inLanguage":"en"}]}</script>
 <a class="wa-float" href="https://wa.me/5491140275043" rel="noopener" aria-label="Message us on WhatsApp" title="Message us on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2.5c-5.25 0-9.5 3.9-9.5 8.7 0 2.62 1.27 4.97 3.27 6.57L5 21.5l4.1-2.08c.92.25 1.89.38 2.9.38 5.25 0 9.5-3.9 9.5-8.7S17.25 2.5 12 2.5zm4.3 11.6c-.18.5-1.05.95-1.45 1-.38.05-.86.07-1.38-.09-.32-.1-.73-.23-1.25-.46-2.2-.95-3.64-3.17-3.75-3.32-.11-.15-.9-1.2-.9-2.29s.57-1.62.77-1.85c.2-.22.44-.28.59-.28h.42c.14 0 .32-.05.5.38.18.44.62 1.52.67 1.63.05.11.09.24.02.39-.07.15-.11.24-.22.37l-.33.39c-.11.11-.22.23-.1.45.13.22.57.94 1.22 1.52.84.75 1.55.98 1.77 1.09.22.11.35.09.48-.05.13-.15.55-.64.7-.86.15-.22.29-.18.5-.11.2.07 1.29.61 1.51.72.22.11.37.16.42.25.06.09.06.52-.12 1.02z"/></svg></a>
 </body>
 </html>

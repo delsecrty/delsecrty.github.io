@@ -8,6 +8,8 @@ Diferencial: la IA la implementa el mismo equipo que disena y opera la infraestr
 
 - [Inicio (castellano)](https://delsecurity.com.ar/): servicios, trayectoria y contacto
 - [Home (English)](https://delsecurity.com.ar/en/): services, track record and contact
+- [Casos](https://delsecurity.com.ar/casos/): los 8 trabajos contados por rubro
+- [Case studies (English)](https://delsecurity.com.ar/en/cases/): the 8 projects described by industry
 - [Inteligencia artificial para empresas](https://delsecurity.com.ar/inteligencia-artificial-para-empresas/): IA privada, agentes de IA, automatizacion y business intelligence
 - [Asistente virtual con IA para profesionales independientes](https://delsecurity.com.ar/asistente-virtual-ia-profesionales/): presupuestos, respuestas a clientes, agenda de visitas y derivacion de llamadas para oficios
 - [Auditoria SEO/AEO y diseno web](https://delsecurity.com.ar/diseno-web-seo-ia/): webs visibles en Google, en asistentes de IA y en Google Maps
