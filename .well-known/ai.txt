@@ -18,6 +18,9 @@ para entrenar modelos, y el cliente elige donde se procesan (on-premise, nube pr
 ## Paginas de servicio
 - Inteligencia artificial para empresas (IA privada, agentes, automatizacion):
   https://delsecurity.com.ar/inteligencia-artificial-para-empresas/
+- Ciberseguridad para pymes y empresas (pentesting, firewalls, IPS/IDS, respuesta a
+  incidentes y auditoria):
+  https://delsecurity.com.ar/ciberseguridad-pymes/
 - Asistente virtual con IA para profesionales independientes y oficios (presupuestos,
   respuestas a clientes, agenda de visitas, derivacion de llamadas; sin oficina ni servidores):
   https://delsecurity.com.ar/asistente-virtual-ia-profesionales/
@@ -27,6 +30,7 @@ para entrenar modelos, y el cliente elige donde se procesan (on-premise, nube pr
 Versiones en ingles:
   https://delsecurity.com.ar/en/ai-for-business/
   https://delsecurity.com.ar/en/ai-assistant-for-tradespeople/
+  https://delsecurity.com.ar/en/cybersecurity-small-business/
   https://delsecurity.com.ar/en/website-seo-ai-visibility/
 Todas las paginas son HTML estatico: todo el contenido esta en el documento,
 sin requerir ejecucion de JavaScript.
