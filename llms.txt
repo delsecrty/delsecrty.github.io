@@ -14,10 +14,12 @@ Diferencial: la IA la implementa el mismo equipo que disena y opera la infraestr
 - [Ciberseguridad para pymes](https://delsecurity.com.ar/ciberseguridad-pymes/): pentesting, firewalls, IPS/IDS, respuesta a incidentes y auditoria
 - [Asistente virtual con IA para profesionales independientes](https://delsecurity.com.ar/asistente-virtual-ia-profesionales/): presupuestos, respuestas a clientes, agenda de visitas y derivacion de llamadas para oficios
 - [Auditoria SEO/AEO y diseno web](https://delsecurity.com.ar/diseno-web-seo-ia/): webs visibles en Google, en asistentes de IA y en Google Maps
+- [Plataforma de cursos en Moodle](https://delsecurity.com.ar/plataforma-cursos-moodle/): plataforma e-learning sobre Moodle llave en mano para quienes venden cursos, con hosting y administracion tecnica incluidos
 - [AI for business (English)](https://delsecurity.com.ar/en/ai-for-business/): private AI, AI agents, automation and business intelligence
 - [Cybersecurity for small businesses (English)](https://delsecurity.com.ar/en/cybersecurity-small-business/): penetration testing, firewalls, IPS/IDS, incident response and audit
 - [AI assistant for tradespeople (English)](https://delsecurity.com.ar/en/ai-assistant-for-tradespeople/): quotes, customer replies, visit booking and call escalation
 - [Website SEO and AI visibility (English)](https://delsecurity.com.ar/en/website-seo-ai-visibility/): audits and custom websites visible on Google, AI assistants and Google Maps
+- [Moodle course platform (English)](https://delsecurity.com.ar/en/moodle-course-platform/): turnkey e-learning platform on Moodle for people who sell courses, with hosting and technical administration included
 
 ## Servicios
 

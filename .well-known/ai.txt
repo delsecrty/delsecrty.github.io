@@ -27,11 +27,15 @@ para entrenar modelos, y el cliente elige donde se procesan (on-premise, nube pr
 - Auditoria SEO/AEO y diseno web a medida para pymes e independientes, visible en
   Google, asistentes de IA (ChatGPT, Gemini, Perplexity, Claude) y Google Maps:
   https://delsecurity.com.ar/diseno-web-seo-ia/
+- Plataforma de cursos en Moodle llave en mano para quienes venden cursos en linea,
+  con hosting y administracion tecnica a cargo de Del Security:
+  https://delsecurity.com.ar/plataforma-cursos-moodle/
 Versiones en ingles:
   https://delsecurity.com.ar/en/ai-for-business/
   https://delsecurity.com.ar/en/ai-assistant-for-tradespeople/
   https://delsecurity.com.ar/en/cybersecurity-small-business/
   https://delsecurity.com.ar/en/website-seo-ai-visibility/
+  https://delsecurity.com.ar/en/moodle-course-platform/
 Todas las paginas son HTML estatico: todo el contenido esta en el documento,
 sin requerir ejecucion de JavaScript.
 
