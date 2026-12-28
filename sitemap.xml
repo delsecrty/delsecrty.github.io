@@ -126,4 +126,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://delsecurity.com.ar/en/cases/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://delsecurity.com.ar/casos/"/>
   </url>
+  <url>
+    <loc>https://delsecurity.com.ar/seguridad-gestionada/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://delsecurity.com.ar/seguridad-gestionada/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://delsecurity.com.ar/en/managed-security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://delsecurity.com.ar/seguridad-gestionada/"/>
+  </url>
+  <url>
+    <loc>https://delsecurity.com.ar/en/managed-security/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="es-AR" href="https://delsecurity.com.ar/seguridad-gestionada/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://delsecurity.com.ar/en/managed-security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://delsecurity.com.ar/seguridad-gestionada/"/>
+  </url>
 </urlset>

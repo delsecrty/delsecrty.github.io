@@ -21,6 +21,10 @@ para entrenar modelos, y el cliente elige donde se procesan (on-premise, nube pr
 - Ciberseguridad para pymes y empresas (pentesting, firewalls, IPS/IDS, respuesta a
   incidentes y auditoria):
   https://delsecurity.com.ar/ciberseguridad-pymes/
+- Seguridad con un click (seguridad gestionada): montaje de la proteccion de la red,
+  monitoreo y guardia 24/7, aviso y reporte ante actividad inusual; planes para
+  5, 20 y 100 equipos, precio a consultar despues del diagnostico:
+  https://delsecurity.com.ar/seguridad-gestionada/
 - Asistente virtual con IA para profesionales independientes y oficios (presupuestos,
   respuestas a clientes, agenda de visitas, derivacion de llamadas; sin oficina ni servidores):
   https://delsecurity.com.ar/asistente-virtual-ia-profesionales/
@@ -31,6 +35,7 @@ Versiones en ingles:
   https://delsecurity.com.ar/en/ai-for-business/
   https://delsecurity.com.ar/en/ai-assistant-for-tradespeople/
   https://delsecurity.com.ar/en/cybersecurity-small-business/
+  https://delsecurity.com.ar/en/managed-security/
   https://delsecurity.com.ar/en/website-seo-ai-visibility/
 Todas las paginas son HTML estatico: todo el contenido esta en el documento,
 sin requerir ejecucion de JavaScript.
