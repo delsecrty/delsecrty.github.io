@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hackeada 2027</title>
+<meta name="robots" content="noindex, nofollow">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;800&family=Inter:wght@400;600&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#020806;color:#d8ffe6;overflow:hidden;font:16px/1.5 Inter,system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+.stage{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.hack{font:800 clamp(44px,13vw,140px)/1 'JetBrains Mono',monospace;color:#39ff7a;letter-spacing:.02em;text-shadow:0 0 18px #39ff7a88;opacity:0;position:relative}
+.hack.on{opacity:1;animation:glitch .35s steps(2) infinite}
+.hack::before,.hack::after{content:attr(data-t);position:absolute;inset:0}
+.hack.on::before{color:#ff2b6d;transform:translate(-4px,2px);clip-path:inset(0 0 55% 0);opacity:.8}
+.hack.on::after{color:#2bd9ff;transform:translate(4px,-2px);clip-path:inset(55% 0 0 0);opacity:.8}
+@keyframes glitch{50%{transform:translate(3px,-2px) skewX(-6deg)}}
+.sub{font:500 14px 'JetBrains Mono',monospace;color:#7dffaa;margin-top:18px;opacity:0;transition:opacity .4s}
+.sub.on{opacity:1}
+.msg{opacity:0;transform:scale(.9);transition:opacity .8s,transform .8s;pointer-events:none}
+.msg.on{opacity:1;transform:none;pointer-events:auto}
+.msg h1{font:800 clamp(60px,15vw,168px)/.88 'Bricolage Grotesque',Inter,sans-serif;font-optical-sizing:auto;letter-spacing:-.045em;margin:0;color:#effff4;text-shadow:0 2px 40px rgba(57,255,122,.18)}
+.msg h1 span{color:inherit}
+.msg p{font:400 clamp(17px,2.3vw,21px)/1.45 'Bricolage Grotesque',Inter,sans-serif;max-width:36ch;margin:26px auto 0;color:#cdeed8}
+.msg small{display:block;margin-top:10px;color:#7dffaa;font:500 13px 'JetBrains Mono',monospace}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+button,.btn{display:inline-flex;align-items:center;text-decoration:none;font:600 16px Inter,sans-serif;min-height:44px;padding:0 22px;border-radius:999px;border:2px solid #39ff7a;background:#39ff7a;color:#02140a;cursor:pointer}
+button.ghost{background:transparent;color:#39ff7a}
+button:focus-visible,.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.note{position:fixed;bottom:10px;left:0;right:0;text-align:center;font-size:13px;color:#5fae80}
+.lang{position:fixed;top:12px;right:12px;z-index:3}
+.lang button{min-height:36px;padding:0 14px;font-size:14px}
+</style></head><body>
+<canvas id="c"></canvas>
+<div class="lang"><button class="ghost" id="lang">EN</button></div>
+<div class="stage"><div><div class="hack" id="hk" data-t="HACKEADA">HACKEADA</div><div class="sub" id="sub">&gt; acceso_concedido: año_nuevo.exe</div></div></div>
+<div class="stage"><div class="msg" id="msg">
+<h1>Feliz <span>2027</span></h1>
+<p id="p1">2026 cerró con Prisma hackeada. Prisma no es cliente de Del Security, tú sí. Por eso, el único que te hackeó fue el Año Nuevo.</p>
+<small id="p2">Del Security · tu sitio sigue a salvo</small>
+<div class="row"><a id="go" class="btn" href="https://delsecurity.com.ar/" target="_blank" rel="noopener">Ver el sitio</a><button class="ghost" id="again">Repetir</button></div>
+</div></div>
+<div class="note" id="note"></div>
+<script>
+{
+const cv=document.getElementById('c'),x=cv.getContext('2d'),hk=document.getElementById('hk'),sub=document.getElementById('sub'),msg=document.getElementById('msg');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const chars='アイウエオカキクケコサシスセソ0123456789ABCDEF2027<>/{}#$';
+let cols=[],fs=18,fade=0,tmr=[],raf;
+function size(){cv.width=innerWidth;cv.height=innerHeight;cols=Array(Math.ceil(cv.width/fs)).fill(0).map(()=>Math.random()*-50)}
+addEventListener('resize',size);size();
+function draw(){x.fillStyle='rgba(2,8,6,0.09)';x.fillRect(0,0,cv.width,cv.height);x.font=fs+'px JetBrains Mono, monospace';
+for(let i=0;i<cols.length;i++){const ch=chars[Math.random()*chars.length|0];x.fillStyle=Math.random()<.04?'#eaffef':'rgba(57,255,122,'+(1-fade*.8)+')';x.fillText(ch,i*fs,cols[i]*fs);if(cols[i]*fs>cv.height&&Math.random()>.975)cols[i]=0;cols[i]++}
+raf=requestAnimationFrame(draw)}
+const T={es:{h:'HACKEADA',s:'> acceso_concedido: año_nuevo.exe',t:'Feliz',p1:'2026 cerró con Prisma hackeada. Prisma no es cliente de Del Security, tú sí. Por eso, el único que te hackeó fue el Año Nuevo.',p2:'Del Security · tu sitio sigue a salvo',go:'Ver el sitio',ag:'Repetir',n:'',l:'EN'},
+en:{h:'HACKED',s:'> access_granted: new_year.exe',t:'Happy',p1:'2026 ended with Prisma hacked. Prisma is not a Del Security client, you are. That is why the only one who hacked you was the New Year.',p2:'Del Security · your site is still safe',go:'See the site',ag:'Replay',n:'',l:'ES'}};
+let L='es';
+const AC={julian:'Julián',martin:'Martín',sebastian:'Sebastián',ramon:'Ramón',joaquin:'Joaquín',maria:'María',lucia:'Lucía',sofia:'Sofía',ines:'Inés',andres:'Andrés',hector:'Héctor',oscar:'Óscar',ivan:'Iván',ruben:'Rubén',german:'Germán',adrian:'Adrián',agustin:'Agustín',valentin:'Valentín',nicolas:'Nicolás',tomas:'Tomás',lopez:'López',gomez:'Gómez'};
+function nm(){const h=location.hash.slice(1).toLowerCase().replace(/[^a-z0-9-]/g,'');if(!h)return'';return h.split('-').filter(Boolean).map(w=>AC[w]||w[0].toUpperCase()+w.slice(1)).join(' ')}
+function title(){const n=nm(),t=T[L].t,h=msg.querySelector('h1');h.textContent='';h.append(t+' ');const sp=document.createElement('span');sp.textContent='2027';h.append(sp);if(n){h.append(',');const b=document.createElement('div');b.style.cssText='font-size:.4em;font-weight:400;letter-spacing:-.02em;margin-top:.3em;color:#9dffbf';b.textContent=n;h.append(b)}}
+addEventListener('hashchange',()=>title());
+function lang(){const t=T[L];hk.textContent=t.h;hk.dataset.t=t.h;sub.textContent=t.s;title();
+for(const k of['p1','p2','go','note'])document.getElementById(k).textContent=t[k==='note'?'n':k];document.getElementById('again').textContent=t.ag;document.getElementById('lang').textContent=t.l;document.documentElement.lang=L}
+function run(){tmr.forEach(clearTimeout);tmr=[];fade=0;hk.classList.remove('on');sub.classList.remove('on');msg.classList.remove('on');
+if(reduce){msg.classList.add('on');return}
+tmr.push(setTimeout(()=>hk.classList.add('on'),900));
+tmr.push(setTimeout(()=>sub.classList.add('on'),1500));
+tmr.push(setTimeout(()=>{hk.classList.remove('on');sub.classList.remove('on');fade=1;msg.classList.add('on')},3400))}
+if(!reduce)draw();
+document.getElementById('again').onclick=run;
+document.getElementById('lang').onclick=()=>{L=L==='es'?'en':'es';lang()};
+title();run();
+}
+</script>
+</body></html>
